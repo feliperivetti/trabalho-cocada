@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+content/
+data/
+*.png
+precos_b3.csv
+
+.vscode/
